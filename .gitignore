@@ -1,0 +1,28 @@
+# Claude Code local config
+.claude/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+logs/
+*.log
+
+# Env / local secrets
+.env
+.env.local
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
